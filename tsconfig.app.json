@@ -1,0 +1,19 @@
+{
+  "extends": "@vue/tsconfig/tsconfig.dom.json",
+  "include": ["env.d.ts", "src/**/*", "src/**/*.vue"],
+  "exclude": ["src/**/__tests__/*"],
+  "compilerOptions": {
+    "composite": true,
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.app.tsbuildinfo",
+    
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./src/*"]
+    },
+    
+    /* 新增配置 */
+    "resolveJsonModule": true,              // ✅ 允许导入 JSON 配置文件
+    "verbatimModuleSyntax": false,          // ✅ 兼容 import 和 import type 混用
+    "types": ["node"]                      // ✅ 提供 Node.js 类型支持
+  }
+}

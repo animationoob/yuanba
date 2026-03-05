@@ -1,0 +1,9 @@
+{
+    "api": {
+      "baseURL": "/yuanbaApi",
+      "timeout": 10000,
+      "headers": {
+        "Content-Type": "application/json"
+      }
+    }
+  }
